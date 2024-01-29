@@ -23,3 +23,15 @@ Local validation on the 2024 competition data. No predictions were submitted to 
 The forest reached **0.88502 ROC AUC** on 33,007 held-out rows. The final CSV contains probabilities.
 
 На отложенных 33 007 строках случайный лес получил **ROC AUC 0,88502**. В итоговом CSV сохранены вероятности.
+
+## Reproduce / Запуск
+
+Place sample_submission.csv, test.csv, train.csv next to the notebook. Use a fresh Python 3.12 environment and run all cells in order. The last cell writes submission.csv. Check the [public data mirror](https://github.com/aaronteork/kaggle-binary_classification_bank_churn/tree/911becd02278325cfaeaaeb8bb55e79bb9635a66/data) for the exact input snapshot.
+
+Положи входные CSV рядом с ноутбуком. В новом окружении Python 3.12 запусти команды ниже и выполни ячейки по порядку. Последняя ячейка сохранит submission.csv. Контрольные суммы относятся к файлам из [публичной копии](https://github.com/aaronteork/kaggle-binary_classification_bank_churn/tree/911becd02278325cfaeaaeb8bb55e79bb9635a66/data).
+
+```bash
+python check_inputs.py
+python -m pip install -r requirements.txt
+jupyter notebook bank_churn.ipynb
+```
